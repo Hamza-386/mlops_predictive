@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/hamza/OneDrive/Bureau/mlops_predictive_maintenance/mlruns/161243496619854693/14f572ecdd24428eb6eac539f4f7c597/artifacts
+end_time: 1764718783731
+entry_point_name: ''
+experiment_id: '161243496619854693'
+lifecycle_stage: active
+run_id: 14f572ecdd24428eb6eac539f4f7c597
+run_name: marvelous-wren-25
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764718776206
+status: 3
+tags: []
+user_id: hamza

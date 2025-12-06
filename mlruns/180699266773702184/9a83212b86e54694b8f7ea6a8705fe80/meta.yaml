@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/hamza/OneDrive/Bureau/mlops_predictive_maintenance/mlruns/180699266773702184/9a83212b86e54694b8f7ea6a8705fe80/artifacts
+end_time: 1764721051977
+entry_point_name: ''
+experiment_id: '180699266773702184'
+lifecycle_stage: active
+run_id: 9a83212b86e54694b8f7ea6a8705fe80
+run_name: unleashed-mole-888
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764721046839
+status: 4
+tags: []
+user_id: hamza

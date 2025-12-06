@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/hamza/OneDrive/Bureau/mlops_predictive_maintenance/mlruns/161243496619854693/models/m-8de66820e1a24b86a9e33eaa3077f5b8/artifacts
+creation_timestamp: 1764718776464
+experiment_id: '161243496619854693'
+last_updated_timestamp: 1764718783694
+model_id: m-8de66820e1a24b86a9e33eaa3077f5b8
+model_type: null
+name: model
+source_run_id: 14f572ecdd24428eb6eac539f4f7c597
+status: 2
+status_message: null

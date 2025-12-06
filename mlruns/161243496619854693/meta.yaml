@@ -1,0 +1,6 @@
+artifact_location: file:///C:/Users/hamza/OneDrive/Bureau/mlops_predictive_maintenance/mlruns/161243496619854693
+creation_time: 1764718775918
+experiment_id: '161243496619854693'
+last_update_time: 1764718775918
+lifecycle_stage: active
+name: predictive_maintenance.\venv\Scripts\python.exe .\src\data_preprocessing.py

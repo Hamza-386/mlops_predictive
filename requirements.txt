@@ -1,0 +1,13 @@
+pandas
+numpy
+scikit-learn
+joblib
+mlflow
+fastapi
+uvicorn
+pydantic
+pyyaml
+python-dotenv
+# Optional: for DVC/Airflow/Prefect if you add them later
+# dvc
+# prefect
